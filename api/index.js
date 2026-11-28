@@ -34,7 +34,7 @@ function fitAliceText(value) {
     .replace(/\s{2,}/g, " ")
     .trim();
 
-  if (text.length <= MAX_ALICE_TEXT) return text || "Не удалось подготовить ответ.";
+  if (text.length <= MAX_ALICE_TEXT) return text || "Прошу прощения, сэр. Не удалось подготовить ответ.";
 
   const candidate = text.slice(0, MAX_ALICE_TEXT - 1);
   const sentenceEnd = Math.max(
